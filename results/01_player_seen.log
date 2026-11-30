@@ -1,0 +1,4 @@
+scenario: player seen by g1
+facts: [['sees', 'g1', 'player']]
+fired: ['see_player_g1', 'raise_alarm_g1', 'alarm_join_g2']
+result: [('state', 'g2', 'search'), ('alarm',), ('sees', 'g1', 'player'), ('state', 'g1', 'chase')]

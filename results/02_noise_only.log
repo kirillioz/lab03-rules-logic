@@ -1,0 +1,4 @@
+scenario: noise heard by g2
+facts: [['hears', 'g2', 'noise']]
+fired: ['hear_noise_g2']
+result: [('state', 'g2', 'investigate'), ('state', 'g1', 'patrol'), ('hears', 'g2', 'noise')]

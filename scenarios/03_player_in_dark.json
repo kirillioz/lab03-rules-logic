@@ -1,0 +1,3 @@
+{"name": "player in dark zone near g1",
+ "facts": [["at", "player", "hall"], ["at", "g1", "hall"], ["hears", "g1", "noise"]],
+ "expect": {"g1": "investigate", "g2": "patrol"}}

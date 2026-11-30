@@ -1,0 +1,4 @@
+scenario: player in dark zone near g1
+facts: [['at', 'player', 'hall'], ['at', 'g1', 'hall'], ['hears', 'g1', 'noise']]
+fired: ['dark_zone', 'hear_noise_g1', 'dark_zone']
+result: [('at', 'g1', 'hall'), ('at', 'player', 'hall'), ('state', 'g2', 'patrol'), ('state', 'g1', 'investigate'), ('hears', 'g1', 'noise')]
